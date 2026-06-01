@@ -4,7 +4,7 @@ Real-time fluid dynamics running on the GPU with the help of WebGL and [Three.js
 
 Demo
 ----
-Play around with fluids [here](http://www.csc.kth.se/~mathar/fluids-2d/). Note that you will most likely have performance issues if you are running on a integrated graphics card.
+Original repository https://github.com/mharrys/fluids-2d. Note that you will most likely have performance issues if you are running on a integrated graphics card.
 
 References
 ----------
